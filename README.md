@@ -1,2 +1,3 @@
 # Minimo
-Downloads for Minimo, a minimalist Android launcherrI'm building. Suggestions welcome!
+Downloads for Minimo, a minimalist Android launcher I'm building. 
+Suggestions welcome!
