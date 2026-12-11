@@ -29,7 +29,7 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 ### Lo que tiene
 
 **Inicio**
-- Reloj en 10 estilos (fino, grueso, apilado, editorial, en palabras, saludo, mono, flip, dial u oculto).
+- Reloj en 10 estilos (fino, grueso, apilado, editorial, en palabras, saludo, mono, flip, dial u oculto). Toca dos veces el reloj para encender la linterna (opcional).
 - Tus apps favoritas en texto, alineadas como quieras, con dock opcional (invisible o con tarjeta).
 - **Notificaciones tranquilas**: una línea discreta bajo el reloj con tus avisos, sin iconos.
 - **Recordatorio suave**: si te pasas del tiempo que elegiste en ciertas apps, una línea te lo dice. Sin bloquear nada.
@@ -37,7 +37,7 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 **Cajón de apps**
 - Sube desde abajo, con el teclado ya abierto. Busca sin acentos («camara» encuentra «Cámara»).
 - Barra A–Z para saltar de letra, en lista o cuadrícula.
-- **Comandos en el buscador**, en español e inglés: `timer 5`, `alarma 7:30`, `g …` (buscar en internet), `mapa …`, `12*3`, `batería`, `cuenta 25 dic`, `dia 25 dic`, `en 45 dias`. Escribe `?` para verlos todos.
+- **Comandos en el buscador**, en español e inglés: `timer 5`, `alarma 7:30`, `g …` (buscar en internet), `mapa …`, `yt …`, `nota comprar pan`, `recuérdame en 20 min sacar la ropa`, `12*3`, `batería`, `dia 25 dic`, `en 45 dias`. Escribe `?` para verlos todos.
 
 **Mi espacio** (desliza a la derecha)
 - Tarjetas: notas, tareas, calendario, próximo evento, tiempo, música, agua, pasos, tiempo de pantalla, gastos del mes, estado del móvil, frase del día, carpetas y widgets de Android.
@@ -70,10 +70,13 @@ Para volver a tu launcher de antes, cámbialo en ese mismo ajuste.
 No hace falta hacer nada: cuando hay versión nueva sale un botoncito arriba a la derecha. Tócalo para bajarla e instalarla, o mantenlo pulsado para saltarte esa versión.
 
 ### Privacidad
-Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin analíticas. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas y cuando tú abres una búsqueda. Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita.
+Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin rastreadores. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas, cuando tú abres una búsqueda y, una vez al día, para descargar de GitHub un archivo diminuto con el que se cuenta cuántos teléfonos usan Mínimo (no envía ningún dato tuyo). Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita.
 
 ### Sugerencias
 ¿Una idea o un fallo? Ábrelo en [Issues](https://github.com/Gabriel4116/minimo-descargas/issues/new). También desde la app: *Ajustes › Acerca de › Enviar una sugerencia*.
+
+### Apoya Mínimo
+Mínimo es gratis y sin anuncios. Si te sirve, puedes invitarme a un café en [PayPal](https://www.paypal.me/GMarinDiaz). También desde la app: *Ajustes › Acerca de › Apoya Mínimo*.
 
 ---
 
@@ -84,7 +87,7 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 ### Features
 
 **Home**
-- Clock in 10 styles (thin, bold, stacked, editorial, words, greeting, mono, flip, dial or hidden).
+- Clock in 10 styles (thin, bold, stacked, editorial, words, greeting, mono, flip, dial or hidden). Double-tap the clock to turn on the flashlight (optional).
 - Your favorite apps as text, aligned your way, with an optional dock (invisible or card).
 - **Calm notifications**: one quiet line under the clock with your alerts, no icons.
 - **Soft reminder**: go over the time you picked for certain apps and a single line tells you. Nothing gets blocked.
@@ -92,7 +95,7 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 **App drawer**
 - Slides up from the bottom with the keyboard already open. Accent-insensitive search.
 - A–Z bar to jump between letters, list or grid layout.
-- **Search commands** in English and Spanish: `timer 5`, `alarm 7:30`, `g …` (web search), `map …`, `12*3`, `battery`, `count 25 dec`, `day 25 dec`, `in 45 days`. Type `?` to see them all.
+- **Search commands** in English and Spanish: `timer 5`, `alarm 7:30`, `g …` (web search), `map …`, `yt …`, `note buy bread`, `remind me in 20 min to call mom`, `12*3`, `battery`, `day 25 dec`, `in 45 days`. Type `?` to see them all.
 
 **My space** (swipe right)
 - Cards: notes, to-dos, calendar, next event, weather, music, water, steps, screen time, monthly spending, device status, quote of the day, folders and Android widgets.
@@ -125,10 +128,13 @@ To go back to your old launcher, change it in that same setting.
 Nothing to do: when a new version is out, a small button appears at the top right. Tap it to download and install, or long-press it to skip that version.
 
 ### Privacy
-Everything stays on your phone: no accounts, no ads, no analytics. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, and when you open a search. Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them.
+Everything stays on your phone: no accounts, no ads, no trackers. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, when you open a search and, once a day, to download a tiny file from GitHub that is used to count how many phones use Mínimo (none of your data is sent). Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them.
 
 ### Feedback
 Got an idea or found a bug? Open an [issue](https://github.com/Gabriel4116/minimo-descargas/issues/new), or from the app: *Settings › About › Send a suggestion*.
+
+### Support Mínimo
+Mínimo is free and has no ads. If it helps you, you can buy me a coffee on [PayPal](https://www.paypal.me/GMarinDiaz). Also from the app: *Settings › About › Support Mínimo*.
 
 ---
 
