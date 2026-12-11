@@ -1,3 +1,135 @@
-# Minimo
-Downloads for Minimo, a minimalist Android launcher I'm building. 
-Suggestions welcome!
+<div align="center">
+
+# Mínimo
+
+**Un launcher minimalista para Android. Menos ruido, más vida.**
+**A minimalist Android launcher. Less noise, more life.**
+
+`v0.23.1` · Android 8+ · Kotlin + Jetpack Compose
+
+[**⬇ Descargar / Download APK**](https://github.com/Gabriel4116/minimo-descargas/releases/download/ultima/minimo.apk)
+
+[Español](#español) · [English](#english)
+
+</div>
+
+<!-- Capturas / Screenshots: añade aquí 3 o 4 imágenes, por ejemplo
+<p align="center">
+  <img src="docs/inicio.png" width="22%"> <img src="docs/cajon.png" width="22%">
+  <img src="docs/mi-espacio.png" width="22%"> <img src="docs/terminal.png" width="22%">
+</p>
+-->
+
+---
+
+## Español
+
+Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, tus apps favoritas en texto y nada más. Sin globos rojos, sin iconos que te llamen. Todo lo demás está a un gesto.
+
+### Lo que tiene
+
+**Inicio**
+- Reloj en 10 estilos (fino, grueso, apilado, editorial, en palabras, saludo, mono, flip, dial u oculto).
+- Tus apps favoritas en texto, alineadas como quieras, con dock opcional (invisible o con tarjeta).
+- **Notificaciones tranquilas**: una línea discreta bajo el reloj con tus avisos, sin iconos.
+- **Recordatorio suave**: si te pasas del tiempo que elegiste en ciertas apps, una línea te lo dice. Sin bloquear nada.
+
+**Cajón de apps**
+- Sube desde abajo, con el teclado ya abierto. Busca sin acentos («camara» encuentra «Cámara»).
+- Barra A–Z para saltar de letra, en lista o cuadrícula.
+- **Comandos en el buscador**, en español e inglés: `timer 5`, `alarma 7:30`, `g …` (buscar en internet), `mapa …`, `12*3`, `batería`, `cuenta 25 dic`, `dia 25 dic`, `en 45 dias`. Escribe `?` para verlos todos.
+
+**Mi espacio** (desliza a la derecha)
+- Tarjetas: notas, tareas, calendario, próximo evento, tiempo, música, agua, pasos, tiempo de pantalla, gastos del mes, estado del móvil, frase del día, carpetas y widgets de Android.
+- **Diario de una línea** con caritas de colores y tu mes en colores.
+
+**Espacio mental** (desliza a la izquierda)
+- Tu tiempo de pantalla de hoy, sin juicios.
+- **Pantalla vs vida**: ese tiempo convertido en cosas reales que podrías haber hecho.
+
+**Apariencia**
+- Tres estilos: normal, **Terminal** (monoespaciada, fósforo verde, ámbar, cian o blanco) y **Papel** (tinta sobre papel).
+- Más de 25 letras, tema claro, oscuro o automático.
+- Fondos dibujados en código: lisos, degradados, arte, animados y que cambian con la hora del día, o tu propia foto con desenfoque.
+- Iconos opcionales en 9 estilos (incluidos de línea y tinta) y packs de iconos.
+
+**Y además**
+- Doble toque para bloquear la pantalla, gestos configurables y un mini tutorial la primera vez.
+- Te avisa solo cuando hay versión nueva y te enseña las novedades (en español o inglés).
+- En español e inglés, según el idioma de tu teléfono.
+
+### Instalar
+1. Abre [este enlace](https://github.com/Gabriel4116/minimo-descargas/releases/download/ultima/minimo.apk) desde el móvil y descarga `minimo.apk`.
+2. Ábrelo. Si Android lo pide, permite instalar apps de esa fuente (tu navegador o gestor de archivos).
+3. Pulsa el botón de inicio y elige **Mínimo** como launcher predeterminado.
+   También en *Ajustes › Aplicaciones › Aplicaciones predeterminadas › Aplicación de inicio*.
+
+Para volver a tu launcher de antes, cámbialo en ese mismo ajuste.
+
+### Actualizar
+No hace falta hacer nada: cuando hay versión nueva sale un botoncito arriba a la derecha. Tócalo para bajarla e instalarla, o mantenlo pulsado para saltarte esa versión.
+
+### Privacidad
+Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin analíticas. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas y cuando tú abres una búsqueda. Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita.
+
+### Sugerencias
+¿Una idea o un fallo? Ábrelo en [Issues](https://github.com/Gabriel4116/minimo-descargas/issues/new). También desde la app: *Ajustes › Acerca de › Enviar una sugerencia*.
+
+---
+
+## English
+
+Mínimo swaps your phone's home screen for something calm: the time, your favorite apps as text, and nothing else. No red badges, no icons begging for attention. Everything else is one gesture away.
+
+### Features
+
+**Home**
+- Clock in 10 styles (thin, bold, stacked, editorial, words, greeting, mono, flip, dial or hidden).
+- Your favorite apps as text, aligned your way, with an optional dock (invisible or card).
+- **Calm notifications**: one quiet line under the clock with your alerts, no icons.
+- **Soft reminder**: go over the time you picked for certain apps and a single line tells you. Nothing gets blocked.
+
+**App drawer**
+- Slides up from the bottom with the keyboard already open. Accent-insensitive search.
+- A–Z bar to jump between letters, list or grid layout.
+- **Search commands** in English and Spanish: `timer 5`, `alarm 7:30`, `g …` (web search), `map …`, `12*3`, `battery`, `count 25 dec`, `day 25 dec`, `in 45 days`. Type `?` to see them all.
+
+**My space** (swipe right)
+- Cards: notes, to-dos, calendar, next event, weather, music, water, steps, screen time, monthly spending, device status, quote of the day, folders and Android widgets.
+- **One-line diary** with colored mood faces and your month in colors.
+
+**Mind space** (swipe left)
+- Today's screen time, no judgment.
+- **Screen vs life**: that time turned into real things you could have done.
+
+**Appearance**
+- Three styles: regular, **Terminal** (monospace, green, amber, cyan or white phosphor) and **Paper** (ink on paper).
+- 25+ fonts, light, dark or automatic theme.
+- Wallpapers drawn in code: solid, gradient, art, live and time-of-day, or your own photo with blur.
+- Optional icons in 9 styles (including line and ink) plus icon packs.
+
+**Also**
+- Double-tap to lock, configurable gestures and a short tutorial on first launch.
+- Tells you when a new version is out and shows what's new (in English or Spanish).
+- In English and Spanish, following your phone's language.
+
+### Install
+1. Open [this link](https://github.com/Gabriel4116/minimo-descargas/releases/download/ultima/minimo.apk) on your phone and download `minimo.apk`.
+2. Open it. If Android asks, allow installing apps from that source (your browser or file manager).
+3. Press the home button and pick **Mínimo** as your default launcher.
+   Also under *Settings › Apps › Default apps › Home app*.
+
+To go back to your old launcher, change it in that same setting.
+
+### Updating
+Nothing to do: when a new version is out, a small button appears at the top right. Tap it to download and install, or long-press it to skip that version.
+
+### Privacy
+Everything stays on your phone: no accounts, no ads, no analytics. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, and when you open a search. Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them.
+
+### Feedback
+Got an idea or found a bug? Open an [issue](https://github.com/Gabriel4116/minimo-descargas/issues/new), or from the app: *Settings › About › Send a suggestion*.
+
+---
+
+Hecho por Gabriel.
