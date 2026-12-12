@@ -70,7 +70,7 @@ Para volver a tu launcher de antes, cámbialo en ese mismo ajuste.
 No hace falta hacer nada: cuando hay versión nueva sale un botoncito arriba a la derecha. Tócalo para bajarla e instalarla, o mantenlo pulsado para saltarte esa versión.
 
 ### Privacidad
-Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin rastreadores. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas, cuando tú abres una búsqueda y, una vez al día, para descargar de GitHub un archivo diminuto con el que se cuenta cuántos teléfonos usan Mínimo (no envía ningún dato tuyo). Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita.
+Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin rastreadores. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas, cuando tú abres una búsqueda y, una vez al día, para descargar de GitHub un archivo diminuto con el que se cuenta cuántos teléfonos usan Mínimo (no envía ningún dato tuyo). Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita. [Política de privacidad completa](PRIVACIDAD.md).
 
 ### Sugerencias
 ¿Una idea o un fallo? Ábrelo en [Issues](https://github.com/Gabriel4116/minimo-descargas/issues/new). También desde la app: *Ajustes › Acerca de › Enviar una sugerencia*.
@@ -128,7 +128,7 @@ To go back to your old launcher, change it in that same setting.
 Nothing to do: when a new version is out, a small button appears at the top right. Tap it to download and install, or long-press it to skip that version.
 
 ### Privacy
-Everything stays on your phone: no accounts, no ads, no trackers. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, when you open a search and, once a day, to download a tiny file from GitHub that is used to count how many phones use Mínimo (none of your data is sent). Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them.
+Everything stays on your phone: no accounts, no ads, no trackers. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, when you open a search and, once a day, to download a tiny file from GitHub that is used to count how many phones use Mínimo (none of your data is sent). Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them. [Full privacy policy](PRIVACIDAD.md#english).
 
 ### Feedback
 Got an idea or found a bug? Open an [issue](https://github.com/Gabriel4116/minimo-descargas/issues/new), or from the app: *Settings › About › Send a suggestion*.
