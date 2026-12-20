@@ -15,12 +15,13 @@
 
 </div>
 
-<!-- Capturas / Screenshots: añade aquí 3 o 4 imágenes, por ejemplo
 <p align="center">
-  <img src="docs/inicio.png" width="22%"> <img src="docs/cajon.png" width="22%">
-  <img src="docs/mi-espacio.png" width="22%"> <img src="docs/terminal.png" width="22%">
+  <img src="docs/inicio.jpg" width="19%" alt="Inicio / Home">
+  <img src="docs/cajon.jpg" width="19%" alt="Cajón de apps / App drawer">
+  <img src="docs/mi-espacio.jpg" width="19%" alt="Mi espacio / My space">
+  <img src="docs/espacio-mental.jpg" width="19%" alt="Espacio mental / Mind space">
+  <img src="docs/ajustes.jpg" width="19%" alt="Ajustes / Settings">
 </p>
--->
 
 ---
 
