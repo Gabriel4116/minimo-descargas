@@ -7,7 +7,7 @@
 **Un launcher minimalista para Android. Menos ruido, más vida.**
 **A minimalist Android launcher. Less noise, more life.**
 
-`v0.25` · Android 8+ · Kotlin + Jetpack Compose
+`v1.0` · Android 8+ · Kotlin + Jetpack Compose
 
 [**⬇ Descargar / Download APK**](https://github.com/Gabriel4116/minimo-descargas/releases/download/ultima/minimo.apk)
 
@@ -32,27 +32,27 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 ### Lo que tiene
 
 **Inicio**
-- Reloj en 10 estilos (fino, grueso, apilado, editorial, en palabras, saludo, mono, flip, dial u oculto). Toca dos veces el reloj para encender la linterna (opcional).
+- Reloj en 16 estilos (fino, grueso, apilado, editorial, en palabras, saludo, mono, flip, dial, órbita, cristal, contorno, agujas, burbuja, veloz u oculto). Mantén pulsado el reloj para moverlo donde quieras. Toca dos veces el reloj para encender la linterna (opcional).
 - Tus apps favoritas en texto, alineadas como quieras, con dock opcional (invisible o con tarjeta).
 - **Notificaciones tranquilas**: una línea discreta bajo el reloj con tus avisos, sin iconos.
 - **Recordatorio suave**: si te pasas del tiempo que elegiste en ciertas apps, una línea te lo dice. Sin bloquear nada.
+- **Despierto 15 min**: un botón en los ajustes rápidos que deja la pantalla encendida 15 minutos, también dentro de otras apps.
 
 **Cajón de apps**
 - Sube desde abajo, con el teclado ya abierto. Busca sin acentos («camara» encuentra «Cámara»).
 - Barra A–Z para saltar de letra, en lista o cuadrícula.
-- **Comandos en el buscador**, en español e inglés: `timer 5`, `alarma 7:30`, `g …` (buscar en internet), `mapa …`, `yt …`, `nota comprar pan`, `recuérdame en 20 min sacar la ropa`, `12*3`, `batería`, `dia 25 dic`, `en 45 dias`. Escribe `?` para verlos todos.
+- **Buscar en internet con solo escribir**: si no es una app ni un comando, se busca, con sugerencias y accesos a Fotos, YouTube y Mapas. Si solo queda una app, se abre sola cuando dejas de escribir; empieza con un espacio para buscar siempre.
+- **Comandos en el buscador**, en español e inglés: `timer 5`, `alarma 7:30`, `g …` (buscar en internet), `mapa …`, `yt …`, `lens` (Google Lens), `nota comprar pan`, `recuérdame en 20 min sacar la ropa`, `12*3`, `batería`, `dia 25 dic`, `en 45 dias`. Escribe `?` para verlos todos.
 
 **Mi espacio** (desliza a la derecha)
-- Tarjetas: notas, tareas, calendario, próximo evento, tiempo, música, agua, pasos, tiempo de pantalla, gastos del mes, estado del móvil, frase del día, carpetas y widgets de Android.
-- **Diario de una línea** con caritas de colores y tu mes en colores.
+- Tarjetas: notas, tareas, calendario, próximo evento, tiempo, música, tiempo de pantalla, gastos del mes, estado del móvil, frase del día, carpetas y widgets de Android.
 
 **Espacio mental** (desliza a la izquierda)
 - Tu tiempo de pantalla de hoy, sin juicios.
-- **Pantalla vs vida**: ese tiempo convertido en cosas reales que podrías haber hecho.
 
 **Apariencia**
-- Tres estilos: normal, **Terminal** (monoespaciada, fósforo verde, ámbar, cian o blanco) y **Papel** (tinta sobre papel).
-- Más de 25 letras, tema claro, oscuro o automático.
+- Dos estilos: normal y **Terminal** (monoespaciada, fósforo verde, ámbar, cian o blanco).
+- 14 letras, tema claro, oscuro o automático.
 - Fondos dibujados en código: lisos, degradados, arte, animados y que cambian con la hora del día, o tu propia foto con desenfoque.
 - Iconos opcionales en 9 estilos (incluidos de línea y tinta) y packs de iconos.
 
@@ -73,7 +73,7 @@ Para volver a tu launcher de antes, cámbialo en ese mismo ajuste.
 No hace falta hacer nada: cuando hay versión nueva sale un botoncito arriba a la derecha. Tócalo para bajarla e instalarla, o mantenlo pulsado para saltarte esa versión.
 
 ### Privacidad
-Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin rastreadores. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas, cuando tú abres una búsqueda y, una vez al día, para descargar de GitHub un archivo diminuto con el que se cuenta cuántos teléfonos usan Mínimo (no envía ningún dato tuyo). Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita. [Política de privacidad completa](PRIVACIDAD.md).
+Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin rastreadores. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas, cuando tú abres una búsqueda, para las sugerencias al buscar (envían a Google lo que escribes, solo si no coincide con ninguna app ni comando; se apagan en Apariencia › Apps) y, una vez al día, para descargar de GitHub un archivo diminuto con el que se cuenta cuántos teléfonos usan Mínimo (no envía ningún dato tuyo). Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita. [Política de privacidad completa](PRIVACIDAD.md).
 
 ### Sugerencias
 ¿Una idea o un fallo? Ábrelo en [Issues](https://github.com/Gabriel4116/minimo-descargas/issues/new). También desde la app: *Ajustes › Acerca de › Enviar una sugerencia*.
@@ -90,27 +90,27 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 ### Features
 
 **Home**
-- Clock in 10 styles (thin, bold, stacked, editorial, words, greeting, mono, flip, dial or hidden). Double-tap the clock to turn on the flashlight (optional).
+- Clock in 16 styles (thin, bold, stacked, editorial, words, greeting, mono, flip, dial, orbit, glass, outline, hands, bubble, sport or hidden). Long-press the clock to move it anywhere. Double-tap the clock to turn on the flashlight (optional).
 - Your favorite apps as text, aligned your way, with an optional dock (invisible or card).
 - **Calm notifications**: one quiet line under the clock with your alerts, no icons.
 - **Soft reminder**: go over the time you picked for certain apps and a single line tells you. Nothing gets blocked.
+- **Awake 15 min**: a quick settings button that keeps the screen on for 15 minutes, also inside other apps.
 
 **App drawer**
 - Slides up from the bottom with the keyboard already open. Accent-insensitive search.
 - A–Z bar to jump between letters, list or grid layout.
-- **Search commands** in English and Spanish: `timer 5`, `alarm 7:30`, `g …` (web search), `map …`, `yt …`, `note buy bread`, `remind me in 20 min to call mom`, `12*3`, `battery`, `day 25 dec`, `in 45 days`. Type `?` to see them all.
+- **Just type to search the web**: anything that is not an app or a command becomes a search, with suggestions and shortcuts to Images, YouTube and Maps. When only one app is left it opens once you stop typing; start with a space to always search.
+- **Search commands** in English and Spanish: `timer 5`, `alarm 7:30`, `g …` (web search), `map …`, `yt …`, `lens` (Google Lens), `note buy bread`, `remind me in 20 min to call mom`, `12*3`, `battery`, `day 25 dec`, `in 45 days`. Type `?` to see them all.
 
 **My space** (swipe right)
-- Cards: notes, to-dos, calendar, next event, weather, music, water, steps, screen time, monthly spending, device status, quote of the day, folders and Android widgets.
-- **One-line diary** with colored mood faces and your month in colors.
+- Cards: notes, to-dos, calendar, next event, weather, music, screen time, monthly spending, device status, quote of the day, folders and Android widgets.
 
 **Mind space** (swipe left)
 - Today's screen time, no judgment.
-- **Screen vs life**: that time turned into real things you could have done.
 
 **Appearance**
-- Three styles: regular, **Terminal** (monospace, green, amber, cyan or white phosphor) and **Paper** (ink on paper).
-- 25+ fonts, light, dark or automatic theme.
+- Two styles: regular and **Terminal** (monospace, green, amber, cyan or white phosphor).
+- 14 fonts, light, dark or automatic theme.
 - Wallpapers drawn in code: solid, gradient, art, live and time-of-day, or your own photo with blur.
 - Optional icons in 9 styles (including line and ink) plus icon packs.
 
@@ -131,7 +131,7 @@ To go back to your old launcher, change it in that same setting.
 Nothing to do: when a new version is out, a small button appears at the top right. Tap it to download and install, or long-press it to skip that version.
 
 ### Privacy
-Everything stays on your phone: no accounts, no ads, no trackers. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, when you open a search and, once a day, to download a tiny file from GitHub that is used to count how many phones use Mínimo (none of your data is sent). Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them. [Full privacy policy](PRIVACIDAD.md#english).
+Everything stays on your phone: no accounts, no ads, no trackers. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, when you open a search, for search suggestions (they send what you type to Google, only when it matches no app or command; turn them off in Appearance › Apps) and, once a day, to download a tiny file from GitHub that is used to count how many phones use Mínimo (none of your data is sent). Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them. [Full privacy policy](PRIVACIDAD.md#english).
 
 ### Feedback
 Got an idea or found a bug? Open an [issue](https://github.com/Gabriel4116/minimo-descargas/issues/new), or from the app: *Settings › About › Send a suggestion*.
