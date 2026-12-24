@@ -7,7 +7,7 @@
 **Un launcher minimalista para Android. Menos ruido, más vida.**
 **A minimalist Android launcher. Less noise, more life.**
 
-`v1.1` · Android 8+ · Kotlin + Jetpack Compose
+`v1.2` · Android 8+ · Kotlin + Jetpack Compose
 
 [**⬇ Descargar / Download APK**](https://github.com/MC4116/minimo-descargas/releases/download/ultima/minimo.apk)
 
@@ -29,7 +29,13 @@
   <img src="docs/escritorio-gruvbox.jpg" width="24%" alt="Escritorio, Gruvbox / Desktop, Gruvbox">
   <img src="docs/escritorio-nord.jpg" width="24%" alt="Escritorio, Nord / Desktop, Nord">
 </p>
-<p align="center"><b>Escritorio</b>, nuevo en la 1.1 · <b>Desktop</b>, new in 1.1</p>
+<p align="center"><b>Escritorio</b> · <b>Desktop</b></p>
+
+<p align="center">
+  <img src="docs/escritorio-negro.jpg" width="24%" alt="Escritorio en negro con el reloj Puntos / Black Desktop with the Dots clock">
+  <img src="docs/escritorio-paneles.jpg" width="24%" alt="Paneles del Escritorio cambiados de sitio / Rearranged Desktop panels">
+</p>
+<p align="center">Nuevo en la 1.2: paleta Negro, reloj Puntos y paneles que se mueven · New in 1.2: Black palette, Dots clock and movable panels</p>
 
 ---
 
@@ -40,7 +46,7 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 ### Lo que tiene
 
 **Inicio**
-- Reloj en 16 estilos (fino, grueso, apilado, editorial, en palabras, saludo, mono, flip, dial, órbita, cristal, contorno, agujas, burbuja, veloz u oculto). Mantén pulsado el reloj para moverlo donde quieras. Toca dos veces el reloj para encender la linterna (opcional).
+- Reloj en 17 estilos (fino, grueso, apilado, editorial, en palabras, saludo, mono, flip, dial, órbita, cristal, contorno, agujas, burbuja, veloz, puntos u oculto). Mantén pulsado el reloj para moverlo donde quieras. Toca dos veces el reloj para encender la linterna (opcional).
 - Tus apps favoritas en texto, alineadas como quieras, con dock opcional (invisible o con tarjeta).
 - **Notificaciones tranquilas**: una línea discreta bajo el reloj con tus avisos, sin iconos.
 - **Recordatorio suave**: si te pasas del tiempo que elegiste en ciertas apps, una línea te lo dice. Sin bloquear nada.
@@ -60,7 +66,7 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 
 **Apariencia**
 - Tres estilos: normal, **Terminal** (monoespaciada, fósforo verde, ámbar, cian o blanco) y **Escritorio**.
-- **Escritorio**: el inicio en paneles, como un escritorio de Linux. Reloj, apps, clima, avisos, música, tiempo de pantalla y dock, con una barra arriba. Quita los que no uses y los demás ocupan su sitio. Cuatro paletas (Tokyo Night, Catppuccin, Gruvbox y Nord), cada una con su fondo.
+- **Escritorio**: el inicio en paneles, como un escritorio de Linux. Reloj, apps, clima, avisos, música, tiempo de pantalla y dock, con una barra arriba. También calendario, notas, una foto y los datos del móvil. Mantén pulsado un panel para moverlo y tira del espacio entre dos para cambiar su tamaño; si quitas uno, los demás ocupan su sitio. Cinco paletas (Tokyo Night, Catppuccin, Gruvbox, Nord y Negro), cada una con su fondo.
 - 14 letras, tema claro, oscuro o automático.
 - Fondos dibujados en código: lisos, degradados, arte, animados y que cambian con la hora del día, o tu propia foto con desenfoque.
 - Iconos opcionales en 9 estilos (incluidos de línea y tinta) y packs de iconos.
@@ -99,7 +105,7 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 ### Features
 
 **Home**
-- Clock in 16 styles (thin, bold, stacked, editorial, words, greeting, mono, flip, dial, orbit, glass, outline, hands, bubble, sport or hidden). Long-press the clock to move it anywhere. Double-tap the clock to turn on the flashlight (optional).
+- Clock in 17 styles (thin, bold, stacked, editorial, words, greeting, mono, flip, dial, orbit, glass, outline, hands, bubble, sport, dots or hidden). Long-press the clock to move it anywhere. Double-tap the clock to turn on the flashlight (optional).
 - Your favorite apps as text, aligned your way, with an optional dock (invisible or card).
 - **Calm notifications**: one quiet line under the clock with your alerts, no icons.
 - **Soft reminder**: go over the time you picked for certain apps and a single line tells you. Nothing gets blocked.
@@ -119,7 +125,7 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 
 **Appearance**
 - Three styles: regular, **Terminal** (monospace, green, amber, cyan or white phosphor) and **Desktop**.
-- **Desktop**: your home screen in panels, like a Linux desktop. Clock, apps, weather, notifications, music, screen time and dock, with a bar on top. Remove the ones you don't use and the rest fill the space. Four palettes (Tokyo Night, Catppuccin, Gruvbox and Nord), each with its own wallpaper.
+- **Desktop**: your home screen in panels, like a Linux desktop. Clock, apps, weather, notifications, music, screen time and dock, with a bar on top. Calendar, notes, a photo and your phone's info too. Hold a panel to move it and drag the space between two to resize them; remove one and the rest fill the space. Five palettes (Tokyo Night, Catppuccin, Gruvbox, Nord and Black), each with its own wallpaper.
 - 14 fonts, light, dark or automatic theme.
 - Wallpapers drawn in code: solid, gradient, art, live and time-of-day, or your own photo with blur.
 - Optional icons in 9 styles (including line and ink) plus icon packs.
