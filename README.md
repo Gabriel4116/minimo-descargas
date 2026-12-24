@@ -7,7 +7,7 @@
 **Un launcher minimalista para Android. Menos ruido, más vida.**
 **A minimalist Android launcher. Less noise, more life.**
 
-`v1.0` · Android 8+ · Kotlin + Jetpack Compose
+`v1.1` · Android 8+ · Kotlin + Jetpack Compose
 
 [**⬇ Descargar / Download APK**](https://github.com/MC4116/minimo-descargas/releases/download/ultima/minimo.apk)
 
@@ -22,6 +22,14 @@
   <img src="docs/espacio-mental.jpg" width="19%" alt="Espacio mental / Mind space">
   <img src="docs/ajustes.jpg" width="19%" alt="Ajustes / Settings">
 </p>
+
+<p align="center">
+  <img src="docs/escritorio-tokyo-night.jpg" width="24%" alt="Escritorio, Tokyo Night / Desktop, Tokyo Night">
+  <img src="docs/escritorio-catppuccin.jpg" width="24%" alt="Escritorio, Catppuccin / Desktop, Catppuccin">
+  <img src="docs/escritorio-gruvbox.jpg" width="24%" alt="Escritorio, Gruvbox / Desktop, Gruvbox">
+  <img src="docs/escritorio-nord.jpg" width="24%" alt="Escritorio, Nord / Desktop, Nord">
+</p>
+<p align="center"><b>Escritorio</b>, nuevo en la 1.1 · <b>Desktop</b>, new in 1.1</p>
 
 ---
 
@@ -51,7 +59,8 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 - Tu tiempo de pantalla de hoy, sin juicios.
 
 **Apariencia**
-- Dos estilos: normal y **Terminal** (monoespaciada, fósforo verde, ámbar, cian o blanco).
+- Tres estilos: normal, **Terminal** (monoespaciada, fósforo verde, ámbar, cian o blanco) y **Escritorio**.
+- **Escritorio**: el inicio en paneles, como un escritorio de Linux. Reloj, apps, clima, avisos, música, tiempo de pantalla y dock, con una barra arriba. Quita los que no uses y los demás ocupan su sitio. Cuatro paletas (Tokyo Night, Catppuccin, Gruvbox y Nord), cada una con su fondo.
 - 14 letras, tema claro, oscuro o automático.
 - Fondos dibujados en código: lisos, degradados, arte, animados y que cambian con la hora del día, o tu propia foto con desenfoque.
 - Iconos opcionales en 9 estilos (incluidos de línea y tinta) y packs de iconos.
@@ -109,7 +118,8 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 - Today's screen time, no judgment.
 
 **Appearance**
-- Two styles: regular and **Terminal** (monospace, green, amber, cyan or white phosphor).
+- Three styles: regular, **Terminal** (monospace, green, amber, cyan or white phosphor) and **Desktop**.
+- **Desktop**: your home screen in panels, like a Linux desktop. Clock, apps, weather, notifications, music, screen time and dock, with a bar on top. Remove the ones you don't use and the rest fill the space. Four palettes (Tokyo Night, Catppuccin, Gruvbox and Nord), each with its own wallpaper.
 - 14 fonts, light, dark or automatic theme.
 - Wallpapers drawn in code: solid, gradient, art, live and time-of-day, or your own photo with blur.
 - Optional icons in 9 styles (including line and ink) plus icon packs.
