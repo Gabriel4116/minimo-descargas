@@ -45,7 +45,7 @@ Si esta política cambia, se actualizará esta página y la fecha de arriba.
 
 ### Contacto
 
-Escríbeme en [Issues de minimo-descargas](https://github.com/Gabriel4116/minimo-descargas/issues/new).
+Escríbeme en [Issues de minimo-descargas](https://github.com/MC4116/minimo-descargas/issues/new).
 
 ---
 
@@ -90,4 +90,4 @@ If this policy changes, this page and the date above will be updated.
 
 ### Contact
 
-Write to me in [minimo-descargas Issues](https://github.com/Gabriel4116/minimo-descargas/issues/new).
+Write to me in [minimo-descargas Issues](https://github.com/MC4116/minimo-descargas/issues/new).
