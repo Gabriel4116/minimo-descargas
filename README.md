@@ -9,7 +9,7 @@
 
 `v1.0` · Android 8+ · Kotlin + Jetpack Compose
 
-[**⬇ Descargar / Download APK**](https://github.com/Gabriel4116/minimo-descargas/releases/download/ultima/minimo.apk)
+[**⬇ Descargar / Download APK**](https://github.com/MC4116/minimo-descargas/releases/download/ultima/minimo.apk)
 
 [Español](#español) · [English](#english)
 
@@ -62,7 +62,7 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 - En español e inglés, según el idioma de tu teléfono.
 
 ### Instalar
-1. Abre [este enlace](https://github.com/Gabriel4116/minimo-descargas/releases/download/ultima/minimo.apk) desde el móvil y descarga `minimo.apk`.
+1. Abre [este enlace](https://github.com/MC4116/minimo-descargas/releases/download/ultima/minimo.apk) desde el móvil y descarga `minimo.apk`.
 2. Ábrelo. Si Android lo pide, permite instalar apps de esa fuente (tu navegador o gestor de archivos).
 3. Pulsa el botón de inicio y elige **Mínimo** como launcher predeterminado.
    También en *Ajustes › Aplicaciones › Aplicaciones predeterminadas › Aplicación de inicio*.
@@ -76,7 +76,7 @@ No hace falta hacer nada: cuando hay versión nueva sale un botoncito arriba a l
 Todo se queda en tu teléfono: sin cuentas, sin anuncios, sin rastreadores. Mínimo solo usa internet para el tiempo (Open-Meteo), para buscar versiones nuevas, cuando tú abres una búsqueda, para las sugerencias al buscar (envían a Google lo que escribes, solo si no coincide con ninguna app ni comando; se apagan en Apariencia › Apps) y, una vez al día, para descargar de GitHub un archivo diminuto con el que se cuenta cuántos teléfonos usan Mínimo (no envía ningún dato tuyo). Los permisos especiales (uso de apps, notificaciones, accesibilidad para el doble toque, calendario, ubicación aproximada para el tiempo) son opcionales y solo se piden al activar la función que los necesita. [Política de privacidad completa](PRIVACIDAD.md).
 
 ### Sugerencias
-¿Una idea o un fallo? Ábrelo en [Issues](https://github.com/Gabriel4116/minimo-descargas/issues/new). También desde la app: *Ajustes › Acerca de › Enviar una sugerencia*.
+¿Una idea o un fallo? Ábrelo en [Issues](https://github.com/MC4116/minimo-descargas/issues/new). También desde la app: *Ajustes › Acerca de › Enviar una sugerencia*.
 
 ### Apoya Mínimo
 Mínimo es gratis y sin anuncios. Si te sirve, puedes invitarme a un café en [PayPal](https://www.paypal.me/GMarinDiaz). También desde la app: *Ajustes › Acerca de › Apoya Mínimo*.
@@ -120,7 +120,7 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 - In English and Spanish, following your phone's language.
 
 ### Install
-1. Open [this link](https://github.com/Gabriel4116/minimo-descargas/releases/download/ultima/minimo.apk) on your phone and download `minimo.apk`.
+1. Open [this link](https://github.com/MC4116/minimo-descargas/releases/download/ultima/minimo.apk) on your phone and download `minimo.apk`.
 2. Open it. If Android asks, allow installing apps from that source (your browser or file manager).
 3. Press the home button and pick **Mínimo** as your default launcher.
    Also under *Settings › Apps › Default apps › Home app*.
@@ -134,7 +134,7 @@ Nothing to do: when a new version is out, a small button appears at the top righ
 Everything stays on your phone: no accounts, no ads, no trackers. Mínimo only goes online for the weather (Open-Meteo), to check for new versions, when you open a search, for search suggestions (they send what you type to Google, only when it matches no app or command; turn them off in Appearance › Apps) and, once a day, to download a tiny file from GitHub that is used to count how many phones use Mínimo (none of your data is sent). Special permissions (app usage, notifications, accessibility for double-tap lock, calendar, approximate location for weather) are optional and only requested when you turn on the feature that needs them. [Full privacy policy](PRIVACIDAD.md#english).
 
 ### Feedback
-Got an idea or found a bug? Open an [issue](https://github.com/Gabriel4116/minimo-descargas/issues/new), or from the app: *Settings › About › Send a suggestion*.
+Got an idea or found a bug? Open an [issue](https://github.com/MC4116/minimo-descargas/issues/new), or from the app: *Settings › About › Send a suggestion*.
 
 ### Support Mínimo
 Mínimo is free and has no ads. If it helps you, you can buy me a coffee on [PayPal](https://www.paypal.me/GMarinDiaz). Also from the app: *Settings › About › Support Mínimo*.
