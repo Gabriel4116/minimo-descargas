@@ -61,7 +61,7 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 - **Despierto 15 min**: un botón en los ajustes rápidos que deja la pantalla encendida 15 minutos, también dentro de otras apps.
 
 **Cajón de apps**
-- Sube desde abajo, con el teclado ya abierto. Busca sin acentos («camara» encuentra «Cámara»).
+- Sube desde abajo como una hoja de cristal que deja ver el fondo (se puede quitar), con el teclado ya abierto. Busca sin acentos («camara» encuentra «Cámara»).
 - Barra A–Z para saltar de letra, en lista o cuadrícula.
 - **Buscar en internet con solo escribir**: si no es una app ni un comando, se busca, con sugerencias y accesos a Fotos, YouTube y Mapas. Si solo queda una app, se abre sola cuando dejas de escribir; empieza con un espacio para buscar siempre.
 - **Comandos en el buscador**, en español e inglés: `timer 5`, `alarma 7:30`, `g …` (buscar en internet), `mapa …`, `yt …`, `lens` (Google Lens), `nota comprar pan`, `recuérdame en 20 min sacar la ropa`, `12*3`, `batería`, `dia 25 dic`, `en 45 dias`. Escribe `?` para verlos todos.
@@ -121,7 +121,7 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 - **Awake 15 min**: a quick settings button that keeps the screen on for 15 minutes, also inside other apps.
 
 **App drawer**
-- Slides up from the bottom with the keyboard already open. Accent-insensitive search.
+- Slides up from the bottom as a sheet of glass over your wallpaper (optional), with the keyboard already open. Accent-insensitive search.
 - A–Z bar to jump between letters, list or grid layout.
 - **Just type to search the web**: anything that is not an app or a command becomes a search, with suggestions and shortcuts to Images, YouTube and Maps. When only one app is left it opens once you stop typing; start with a space to always search.
 - **Search commands** in English and Spanish: `timer 5`, `alarm 7:30`, `g …` (web search), `map …`, `yt …`, `lens` (Google Lens), `note buy bread`, `remind me in 20 min to call mom`, `12*3`, `battery`, `day 25 dec`, `in 45 days`. Type `?` to see them all.
