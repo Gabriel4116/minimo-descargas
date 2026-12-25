@@ -7,7 +7,7 @@
 **Un launcher minimalista para Android. Menos ruido, más vida.**
 **A minimalist Android launcher. Less noise, more life.**
 
-`v1.2` · Android 8+ · Kotlin + Jetpack Compose
+`v1.4` · Android 8+ · Kotlin + Jetpack Compose
 
 [**⬇ Descargar / Download APK**](https://github.com/MC4116/minimo-descargas/releases/download/ultima/minimo.apk)
 
@@ -24,6 +24,14 @@
 </p>
 
 <p align="center">
+  <img src="docs/bosque-claro.jpg" width="24%" alt="Bosque en claro / Forest, light">
+  <img src="docs/bosque-oscuro.jpg" width="24%" alt="Bosque en oscuro / Forest, dark">
+  <img src="docs/bosque-apps.jpg" width="24%" alt="Todas las apps con el abecedario / All apps with the alphabet">
+  <img src="docs/bosque-hoy.jpg" width="24%" alt="Bosque, tarjeta Hoy / Forest, Today card">
+</p>
+<p align="center"><b>Bosque</b> · <b>Forest</b><br>Nuevo en la 1.4 · New in 1.4</p>
+
+<p align="center">
   <img src="docs/escritorio-tokyo-night.jpg" width="24%" alt="Escritorio, Tokyo Night / Desktop, Tokyo Night">
   <img src="docs/escritorio-catppuccin.jpg" width="24%" alt="Escritorio, Catppuccin / Desktop, Catppuccin">
   <img src="docs/escritorio-gruvbox.jpg" width="24%" alt="Escritorio, Gruvbox / Desktop, Gruvbox">
@@ -35,7 +43,7 @@
   <img src="docs/escritorio-negro.jpg" width="24%" alt="Escritorio en negro con el reloj Puntos / Black Desktop with the Dots clock">
   <img src="docs/escritorio-paneles.jpg" width="24%" alt="Paneles del Escritorio cambiados de sitio / Rearranged Desktop panels">
 </p>
-<p align="center">Nuevo en la 1.2: paleta Negro, reloj Puntos y paneles que se mueven · New in 1.2: Black palette, Dots clock and movable panels</p>
+<p align="center">Paleta Negro, reloj Puntos y paneles que se mueven · Black palette, Dots clock and movable panels</p>
 
 ---
 
@@ -65,7 +73,8 @@ Mínimo cambia la pantalla de inicio de tu móvil por algo tranquilo: la hora, t
 - Tu tiempo de pantalla de hoy, sin juicios.
 
 **Apariencia**
-- Tres estilos: normal, **Terminal** (monoespaciada, fósforo verde, ámbar, cian o blanco) y **Escritorio**.
+- Tres estilos: normal, **Bosque** y **Escritorio**.
+- **Bosque**: el día en vertical, un bosque con niebla en el borde y tus apps con iconos de línea, en claro, oscuro o automático. Desliza el dedo por las letras del borde y salen ahí mismo todas tus apps. La tarjeta de arriba tiene tres páginas: día, semana y hoy.
 - **Escritorio**: el inicio en paneles, como un escritorio de Linux. Reloj, apps, clima, avisos, música, tiempo de pantalla y dock, con una barra arriba. También calendario, notas, una foto y los datos del móvil. Mantén pulsado un panel para moverlo y tira del espacio entre dos para cambiar su tamaño; si quitas uno, los demás ocupan su sitio. Cinco paletas (Tokyo Night, Catppuccin, Gruvbox, Nord y Negro), cada una con su fondo.
 - 14 letras, tema claro, oscuro o automático.
 - Fondos dibujados en código: lisos, degradados, arte, animados y que cambian con la hora del día, o tu propia foto con desenfoque.
@@ -124,7 +133,8 @@ Mínimo swaps your phone's home screen for something calm: the time, your favori
 - Today's screen time, no judgment.
 
 **Appearance**
-- Three styles: regular, **Terminal** (monospace, green, amber, cyan or white phosphor) and **Desktop**.
+- Three styles: regular, **Forest** and **Desktop**.
+- **Forest**: the day written vertically, a misty forest on the edge and your apps with line icons, in light, dark or automatic. Slide your finger down the letters on the edge and all your apps appear right there. The top card has three pages: day, week and today.
 - **Desktop**: your home screen in panels, like a Linux desktop. Clock, apps, weather, notifications, music, screen time and dock, with a bar on top. Calendar, notes, a photo and your phone's info too. Hold a panel to move it and drag the space between two to resize them; remove one and the rest fill the space. Five palettes (Tokyo Night, Catppuccin, Gruvbox, Nord and Black), each with its own wallpaper.
 - 14 fonts, light, dark or automatic theme.
 - Wallpapers drawn in code: solid, gradient, art, live and time-of-day, or your own photo with blur.
